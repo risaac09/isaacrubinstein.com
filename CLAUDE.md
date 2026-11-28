@@ -29,4 +29,3 @@ There is no build. Deploys are pushes: GitHub Pages serves `main` at the root (l
 
 ## Routing
 - Tier: none. A public brand surface, not a stack-data consumer. The spine is stack-data, Tier 1, a sibling clone (`../stack-data`).
-- The phase-zero `.claude/` kit is deployed here and its trigger phrases work. Kit files under `.claude/` are managed by the kit deploy, not edited ad hoc.
