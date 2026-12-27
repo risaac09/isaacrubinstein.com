@@ -1,12 +1,14 @@
 # isaacrubinstein.com
 
-Single-page static site for Isaac Rubinstein, MPH, Independent Program Evaluator & Advisor.
+Static site for Isaac Rubinstein, MPH, Independent Program Evaluator & Advisor.
 
 ## Files
 
 | File | Purpose |
 |---|---|
-| `index.html` | Entire site (HTML, CSS, JS inline) |
+| `index.html` | Home page |
+| `method/`, `work/`, `writing/` | Subpages |
+| `styles.css` | Shared styles and design tokens |
 | `favicon.svg` | Primary favicon (monogram "IR" on ink) |
 | `favicon.ico` | Legacy favicon for older browsers |
 | `apple-touch-icon.png` | iOS home-screen icon (180×180) |
@@ -15,26 +17,12 @@ Single-page static site for Isaac Rubinstein, MPH, Independent Program Evaluator
 | `robots.txt` | Crawler directives |
 | `sitemap.xml` | Sitemap for search engines |
 | `serve.sh` | Local dev server wrapper (`python3 -m http.server`) |
-| `headshot.jpg` | **You must add this.** Square ~500×500px. Until present, a neutral silhouette placeholder renders. |
-| `cv.pdf` | **You must add this.** Referenced from the Contact section "Download CV" button. |
+| `headshot.jpg` | Portrait, square |
+| `cv.pdf` | Linked from the Contact section |
 
 ## Deploy
 
-### Netlify (drag-and-drop)
-1. Go to https://app.netlify.com/drop
-2. Drag this folder onto the drop zone
-3. Point `isaacrubinstein.com` at the Netlify site (Domain settings → Add custom domain)
-
-### GitHub Pages
-1. Push to a GitHub repo
-2. Repo → Settings → Pages → Source: `main` / `(root)`
-3. For a custom domain, add a `CNAME` file containing `isaacrubinstein.com` and configure DNS
-
-### Vercel
-```
-vercel
-```
-Accept defaults.
+Push to `main`. GitHub Pages serves the root, and `CNAME` sets the domain.
 
 ## Local development
 ```
@@ -44,8 +32,6 @@ Serves on `http://localhost:8000`.
 
 ## Pre-launch checklist
 
-- [ ] Add `headshot.jpg` (square, ≥500×500)
-- [ ] Add `cv.pdf`
 - [ ] Verify `mailto:isaac@isaacrubinstein.com` resolves
 - [ ] Test Open Graph preview in the [Meta Sharing Debugger](https://developers.facebook.com/tools/debug/) and [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/)
 - [ ] Submit `sitemap.xml` to Google Search Console
